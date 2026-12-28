@@ -80,6 +80,12 @@ This account is where we publish the tools we build along the way, mainly for Ar
 <br><b><a href="https://github.com/mustashar-dz/glyph-transitions">glyph-transitions</a></b> · <a href="https://mustashar-dz.github.io/glyph-transitions/">Live demo</a><br>Page transitions made of characters, with no dependency
 </td>
 </tr>
+<tr>
+<td colspan="2">
+<a href="https://github.com/mustashar-dz/ai-team-starter"><img src="assets/ai-team-starter.webp" alt="A document passes from writer to designer, developer, qa and finance" width="100%"></a>
+<br><b><a href="https://github.com/mustashar-dz/ai-team-starter">ai-team-starter</a></b><br>A small team of Claude Code agents for a small company
+</td>
+</tr>
 </table>
 
 Everything here is MIT licensed. Issues and pull requests are welcome, in Arabic, French or English.

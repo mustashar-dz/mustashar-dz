@@ -24,6 +24,12 @@ This account is where we publish the tools we build along the way, mainly for AI
 <table>
 <tr>
 <td colspan="2">
+<a href="https://github.com/mustashar-dz/unhappen"><img src="assets/unhappen.webp" alt="Three steps in a stack: the one that deleted four files is pulled out, the files come back and the other two steps stay" width="100%"></a>
+<br><b><a href="https://github.com/mustashar-dz/unhappen">unhappen</a></b><br>Undo for coding agents: take out one step, even a shell command, and keep the work that came after
+</td>
+</tr>
+<tr>
+<td colspan="2">
 <a href="https://github.com/mustashar-dz/claude-pixel-office"><img src="assets/claude-pixel-office.webp" alt="A pixel-art office with agents at their desks" width="100%"></a>
 <br><b><a href="https://github.com/mustashar-dz/claude-pixel-office">claude-pixel-office</a></b><br>A pixel-art office beside your chat, where running agents sit at their desks
 </td>

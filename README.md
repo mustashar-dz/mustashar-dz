@@ -30,6 +30,12 @@ Turns a website you own into a real iPhone and Android app. It reads your produc
 <br><b><a href="https://github.com/mustashar-dz/wordwide">wordwide</a></b><br>Translates a website into any language, then opens every page in a real browser to find what broke
 </td>
 </tr>
+<tr>
+<td colspan="2">
+<a href="https://github.com/mustashar-dz/selfsame"><img src="assets/selfsame.webp" alt="A question about glossy labels for a bakery travels back along a timeline to the answer given in February, then the three kinds of answer appear" width="100%"></a>
+<br><b><a href="https://github.com/mustashar-dz/selfsame">selfsame</a></b><br>Finds what you already decided, quotes you with the date, and says "I don't know" when you never did
+</td>
+</tr>
 </table>
 
 ### About

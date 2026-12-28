@@ -9,7 +9,7 @@
 
 Mustashar is a web and digital company based in Algiers, Algeria. Since 2016 we have designed and built websites, online stores and custom platforms in Arabic, French and English.
 
-This account is where we publish the tools we build along the way, mainly for Arabic text, right-to-left interfaces and the Algerian web.
+This account is where we publish the tools we build along the way, mainly for AI coding agents, web design, Arabic text and right-to-left interfaces.
 
 ### What we do
 
@@ -18,6 +18,65 @@ This account is where we publish the tools we build along the way, mainly for Ar
 - **Digital transformation**: internal systems, dashboards and AI-assisted workflows
 
 <!-- projects -->
+
+### AI agents and security
+
+<table>
+<tr>
+<td colspan="2">
+<a href="https://github.com/mustashar-dz/claude-pixel-office"><img src="assets/claude-pixel-office.gif" alt="A pixel-art office with agents at their desks" width="100%"></a>
+<br><b><a href="https://github.com/mustashar-dz/claude-pixel-office">claude-pixel-office</a></b><br>A pixel-art office beside your chat, where running agents sit at their desks
+</td>
+</tr>
+<tr>
+<td colspan="2">
+<a href="https://github.com/mustashar-dz/hardpoint"><img src="assets/hardpoint.webp" alt="Ten requests reach a wall: five pass through gaps, then the gaps are closed and none pass" width="100%"></a>
+<br><b><a href="https://github.com/mustashar-dz/hardpoint">hardpoint</a></b><br>Five defensive security skills: they find what is wrong with a website, help fix it, and check again
+</td>
+</tr>
+<tr>
+<td colspan="2">
+<a href="https://github.com/mustashar-dz/ai-team-starter"><img src="assets/ai-team-starter.webp" alt="A document passes from writer to designer, developer, qa and finance" width="100%"></a>
+<br><b><a href="https://github.com/mustashar-dz/ai-team-starter">ai-team-starter</a></b><br>A small team of Claude Code agents for a small company
+</td>
+</tr>
+</table>
+
+### Web design
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/mustashar-dz/not-ai-looking"><img src="assets/not-ai-looking.webp" alt="A generic purple page is marked, then replaced by a calm page about bicycles" width="100%"></a>
+<br><b><a href="https://github.com/mustashar-dz/not-ai-looking">not-ai-looking</a></b><br>A skill and audit script for web pages that should not look machine-made
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/mustashar-dz/glyph-transitions"><img src="assets/glyph-transitions.webp" alt="Landscapes covered and revealed by moving characters" width="100%"></a>
+<br><b><a href="https://github.com/mustashar-dz/glyph-transitions">glyph-transitions</a></b> · <a href="https://mustashar-dz.github.io/glyph-transitions/">Live demo</a><br>Page transitions made of characters, with no dependency
+</td>
+</tr>
+</table>
+
+### Online stores and Algeria
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/mustashar-dz/geo-price"><img src="assets/geo-price.webp" alt="One price shown in dollars, dinars, euros and riyals" width="100%"></a>
+<br><b><a href="https://github.com/mustashar-dz/geo-price">geo-price</a></b> · <a href="https://mustashar-dz.github.io/geo-price/">Live demo</a><br>Your own fixed prices, shown in each visitor's currency
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/mustashar-dz/dz-checkout"><img src="assets/dz-checkout.webp" alt="An Arabic order form being filled in while the total updates" width="100%"></a>
+<br><b><a href="https://github.com/mustashar-dz/dz-checkout">dz-checkout</a></b> · <a href="https://mustashar-dz.github.io/dz-checkout/">Live demo</a><br>Cash on delivery order form in one file, Arabic and French
+</td>
+</tr>
+<tr>
+<td colspan="2">
+<a href="https://github.com/mustashar-dz/algeria-69-wilayas"><img src="assets/algeria-69-wilayas.webp" alt="A map of Algeria that grows from 48 to 58 to 69 wilayas" width="100%"></a>
+<br><b><a href="https://github.com/mustashar-dz/algeria-69-wilayas">algeria-69-wilayas</a></b><br>The 69 wilayas in Arabic and French, as JSON, CSV and a small library
+</td>
+</tr>
+</table>
 
 ### Arabic and right-to-left
 
@@ -36,54 +95,6 @@ This account is where we publish the tools we build along the way, mainly for Ar
 <td width="50%" valign="top">
 <a href="https://github.com/mustashar-dz/rtl-landing-kit"><img src="assets/rtl-landing-kit.webp" alt="Three Arabic landing pages scrolling one after the other" width="100%"></a>
 <br><b><a href="https://github.com/mustashar-dz/rtl-landing-kit">rtl-landing-kit</a></b> · <a href="https://mustashar-dz.github.io/rtl-landing-kit/">Live demo</a><br>Three Arabic landing pages, designed from right to left
-</td>
-</tr>
-</table>
-
-### The Algerian web
-
-<table>
-<tr>
-<td colspan="2">
-<a href="https://github.com/mustashar-dz/algeria-69-wilayas"><img src="assets/algeria-69-wilayas.webp" alt="A map of Algeria that grows from 48 to 58 to 69 wilayas" width="100%"></a>
-<br><b><a href="https://github.com/mustashar-dz/algeria-69-wilayas">algeria-69-wilayas</a></b><br>The 69 wilayas in Arabic and French, as JSON, CSV and a small library
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/mustashar-dz/dz-checkout"><img src="assets/dz-checkout.webp" alt="An Arabic order form being filled in while the total updates" width="100%"></a>
-<br><b><a href="https://github.com/mustashar-dz/dz-checkout">dz-checkout</a></b> · <a href="https://mustashar-dz.github.io/dz-checkout/">Live demo</a><br>Cash on delivery order form in one file, Arabic and French
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/mustashar-dz/geo-price"><img src="assets/geo-price.webp" alt="One price shown in dollars, dinars, euros and riyals" width="100%"></a>
-<br><b><a href="https://github.com/mustashar-dz/geo-price">geo-price</a></b> · <a href="https://mustashar-dz.github.io/geo-price/">Live demo</a><br>Your own fixed prices, shown in each visitor's currency
-</td>
-</tr>
-</table>
-
-### Claude Code and design
-
-<table>
-<tr>
-<td colspan="2">
-<a href="https://github.com/mustashar-dz/claude-pixel-office"><img src="assets/claude-pixel-office.gif" alt="A pixel-art office with agents at their desks" width="100%"></a>
-<br><b><a href="https://github.com/mustashar-dz/claude-pixel-office">claude-pixel-office</a></b><br>A pixel-art office beside your chat, where running agents sit at their desks
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/mustashar-dz/not-ai-looking"><img src="assets/not-ai-looking.webp" alt="A generic purple page is marked, then replaced by a calm page about bicycles" width="100%"></a>
-<br><b><a href="https://github.com/mustashar-dz/not-ai-looking">not-ai-looking</a></b><br>A skill and audit script for web pages that should not look machine-made
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/mustashar-dz/glyph-transitions"><img src="assets/glyph-transitions.webp" alt="Landscapes covered and revealed by moving characters" width="100%"></a>
-<br><b><a href="https://github.com/mustashar-dz/glyph-transitions">glyph-transitions</a></b> · <a href="https://mustashar-dz.github.io/glyph-transitions/">Live demo</a><br>Page transitions made of characters, with no dependency
-</td>
-</tr>
-<tr>
-<td colspan="2">
-<a href="https://github.com/mustashar-dz/ai-team-starter"><img src="assets/ai-team-starter.webp" alt="A document passes from writer to designer, developer, qa and finance" width="100%"></a>
-<br><b><a href="https://github.com/mustashar-dz/ai-team-starter">ai-team-starter</a></b><br>A small team of Claude Code agents for a small company
 </td>
 </tr>
 </table>

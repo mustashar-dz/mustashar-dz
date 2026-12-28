@@ -20,6 +20,12 @@ Turns a website you own into a real iPhone and Android app. It reads your produc
 <table>
 <tr>
 <td colspan="2">
+<a href="https://github.com/mustashar-dz/linestop"><img src="assets/linestop.webp" alt="Answers of an agent pass on a belt, one is lifted off and found wrong, a chart reaches its limit and the line stops" width="100%"></a>
+<br><b><a href="https://github.com/mustashar-dz/linestop">linestop</a></b><br>Quality control for AI agents: people check a sample, and the agent stops when it makes more mistakes than chance explains
+</td>
+</tr>
+<tr>
+<td colspan="2">
 <a href="https://github.com/mustashar-dz/unhappen"><img src="assets/unhappen.webp" alt="Three steps in a stack: the one that deleted four files is pulled out, the files come back and the other two steps stay" width="100%"></a>
 <br><b><a href="https://github.com/mustashar-dz/unhappen">unhappen</a></b><br>Undo for coding agents: take out one step, even a shell command, and keep the work that came after
 </td>

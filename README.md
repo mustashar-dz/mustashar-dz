@@ -5,6 +5,33 @@
   </picture>
 </a>
 
+<!-- latest -->
+
+<h2><a href="https://github.com/mustashar-dz/pocketable">Pocketable</a>: your website as a real phone app</h2>
+
+<a href="https://github.com/mustashar-dz/pocketable"><img src="assets/pocketable.webp" alt="A shop website turns round and is now a phone app: its tabs and a product open, then the same app stands in dark mode and in Arabic" width="100%"></a>
+
+Turns a website you own into a real iPhone and Android app. It reads your products, articles and colours and writes native screens with React Native: tabs, search, saved items, dark mode, right-to-left, and content that works without a connection. Not a web page in a frame.
+
+**[Open Pocketable](https://github.com/mustashar-dz/pocketable)**
+
+### Also new
+
+<table>
+<tr>
+<td colspan="2">
+<a href="https://github.com/mustashar-dz/unhappen"><img src="assets/unhappen.webp" alt="Three steps in a stack: the one that deleted four files is pulled out, the files come back and the other two steps stay" width="100%"></a>
+<br><b><a href="https://github.com/mustashar-dz/unhappen">unhappen</a></b><br>Undo for coding agents: take out one step, even a shell command, and keep the work that came after
+</td>
+</tr>
+<tr>
+<td colspan="2">
+<a href="https://github.com/mustashar-dz/wordwide"><img src="assets/wordwide.webp" alt="Arabic, German and Japanese pages with their faults outlined in violet, then repaired and marked ok" width="100%"></a>
+<br><b><a href="https://github.com/mustashar-dz/wordwide">wordwide</a></b><br>Translates a website into any language, then opens every page in a real browser to find what broke
+</td>
+</tr>
+</table>
+
 ### About
 
 Mustashar is a web and digital company based in Algiers, Algeria. Since 2016 we have designed and built websites, online stores and custom platforms in Arabic, French and English.
@@ -22,12 +49,6 @@ This account is where we publish the tools we build along the way, mainly for AI
 ### AI agents and security
 
 <table>
-<tr>
-<td colspan="2">
-<a href="https://github.com/mustashar-dz/unhappen"><img src="assets/unhappen.webp" alt="Three steps in a stack: the one that deleted four files is pulled out, the files come back and the other two steps stay" width="100%"></a>
-<br><b><a href="https://github.com/mustashar-dz/unhappen">unhappen</a></b><br>Undo for coding agents: take out one step, even a shell command, and keep the work that came after
-</td>
-</tr>
 <tr>
 <td colspan="2">
 <a href="https://github.com/mustashar-dz/claude-pixel-office"><img src="assets/claude-pixel-office.webp" alt="A pixel-art office with agents at their desks" width="100%"></a>

@@ -1,7 +1,7 @@
 <a href="https://mustashar.org">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.png">
-    <img src="assets/banner.webp" alt="Mustashar: websites, platforms and open tools for the Arabic web" width="100%">
+    <img src="assets/banner.webp" alt="Mustashar: a lime ball rolls over four of our projects and the letter m, hops along the name and lands as its full stop" width="100%">
   </picture>
 </a>
 

@@ -24,7 +24,7 @@ This account is where we publish the tools we build along the way, mainly for AI
 <table>
 <tr>
 <td colspan="2">
-<a href="https://github.com/mustashar-dz/claude-pixel-office"><img src="assets/claude-pixel-office.gif" alt="A pixel-art office with agents at their desks" width="100%"></a>
+<a href="https://github.com/mustashar-dz/claude-pixel-office"><img src="assets/claude-pixel-office.webp" alt="A pixel-art office with agents at their desks" width="100%"></a>
 <br><b><a href="https://github.com/mustashar-dz/claude-pixel-office">claude-pixel-office</a></b><br>A pixel-art office beside your chat, where running agents sit at their desks
 </td>
 </tr>
